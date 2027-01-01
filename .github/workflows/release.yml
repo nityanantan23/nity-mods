@@ -43,7 +43,7 @@ jobs:
       - name: Check Belanje UI behavior
         working-directory: apps/belanje
         run: node tests/ui.test.cjs
-      - uses: actions/upload-artifact@v6
+      - uses: actions/upload-artifact@v7
         with:
           name: nity-mods-two-apps
           path: dist/
